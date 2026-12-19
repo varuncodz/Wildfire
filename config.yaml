@@ -1,0 +1,46 @@
+simulation:
+  grid_size: 64
+  cell_size_meters: 100
+  time_step_minutes: 10
+  max_steps: 500
+  ignition_threshold: 0.3
+  burn_duration_steps: 30
+
+terrain:
+  elevation_range: [0, 2000]
+  slope_weight: 0.3
+  vegetation_density_range: [0.0, 1.0]
+  moisture_range: [0.0, 1.0]
+
+weather:
+  wind_speed_range: [0, 30]
+  wind_direction_range: [0, 360]
+  temperature_range: [-10, 45]
+  humidity_range: [0, 100]
+
+fire_physics:
+  base_spread_rate: 0.05
+  slope_factor: 1.5
+  wind_factor: 2.0
+  vegetation_factor: 1.8
+  moisture_damping: 0.7
+
+agents:
+  num_firefighters: 8
+  max_speed: 3.0
+  suppression_radius: 2
+  suppression_strength: 0.8
+  cooldown_steps: 5
+  refill_time: 10
+
+optimization:
+  risk_weight: 0.4
+  distance_weight: 0.3
+  resource_weight: 0.3
+  planning_horizon: 20
+
+visualization:
+  update_interval: 100
+  color_scheme: "fire"
+  show_predictions: true
+  show_agents: true
